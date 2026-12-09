@@ -80,7 +80,7 @@ contribute:
 
 # --- Contacts (bottom of "Contribute") ---------------------------
 contacts:
-   - name: "Paul J. Silvia"
+  - name: "Paul J. Silvia"
     place: "University of North Carolina at Greensboro"
     email: "P_SILVIA@uncg.edu"
   - name: "Mathias Benedek"
