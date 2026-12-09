@@ -80,16 +80,16 @@ contribute:
 
 # --- Contacts (bottom of "Contribute") ---------------------------
 contacts:
-  - name: "Yoed N. Kenett"
-    place: "Technion - Israel Institute of Technology"
-    email: "yoedk@technion.ac.il"
-  - name: "Paul J. Silvia"
+   - name: "Paul J. Silvia"
     place: "University of North Carolina at Greensboro"
     email: "P_SILVIA@uncg.edu"
   - name: "Mathias Benedek"
     place: "University of Graz"
     email: "mathias.benedek@uni-graz.at"
-
+  - name: "Yoed N. Kenett"
+    place: "Technion - Israel Institute of Technology"
+    email: "yoedk@technion.ac.il"
+    
 # =================================================================
 #  Technical settings below. Please do not change.
 # =================================================================
