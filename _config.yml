@@ -46,8 +46,7 @@ article:
   doi: "https://doi.org/10.1027/2698-1866/a000140"
   pdf: "STAC Paper - Kenett et al 2026 PTAD.pdf"
 
-supported: "STAC is supported by Division 10 of the American Psychological Association (Psychology of Aesthetics, Creativity, and the Arts) and the Society for the Neuroscience of Creativity."
-
+supported: "STAC is supported by [Division 10 of the American Psychological Association (Psychology of Aesthetics, Creativity, and the Arts)](https://www.div10.org) and the [Society for the Neuroscience of Creativity (SfNC)](https://www.tsfnc.org)."
 # --- Texts on the "Welcome" page ---------------------------------
 welcome:
   - heading: "About this archive"

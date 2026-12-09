@@ -46,7 +46,7 @@ window.STAC_SITE = {
   sections: {{ site.sections | jsonify }},
   citation: {{ site.citation | jsonify }},
   article: {{ site.article | jsonify }},
-  supported: {{ site.supported | jsonify }},
+  supported: {{ site.supported | markdownify | strip | jsonify }},
   welcomeSections: [{% for s in site.welcome %}{"heading": {{ s.heading | jsonify }}, "html": {{ s.text | markdownify | jsonify | replace: "</", "<\/" }}}{% unless forloop.last %},{% endunless %}{% endfor %}],
   contributeSections: [{% for s in site.contribute %}{"heading": {{ s.heading | jsonify }}, "html": {{ s.text | markdownify | jsonify | replace: "</", "<\/" }}}{% unless forloop.last %},{% endunless %}{% endfor %}],
   contact: { people: {{ site.contacts | jsonify }} },

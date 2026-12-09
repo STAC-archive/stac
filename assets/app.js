@@ -73,7 +73,7 @@ function renderWelcome() {
         ${SITE.preview ? `<a class="btn secondary" aria-disabled="true">Download PDF</a>` : `<a class="btn secondary" href="${esc(SITE.base + "/" + fileUrl(a.pdf))}" download>Download PDF</a>`}
       </div>
     </div>
-    <p class="supported">${esc(SITE.supported)}</p>`;
+    <div class="supported">${SITE.supported}</div>`;
   bindSectionBoxes(true);
 }
 
