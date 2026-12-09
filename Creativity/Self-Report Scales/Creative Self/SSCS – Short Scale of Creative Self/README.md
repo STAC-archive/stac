@@ -1,7 +1,7 @@
 ---
 title: "Short Scale of Creative Self"
 acronym: "SSCS"
-languages: [English]
+languages: [English, German]
 ---
 
 # SSCS – Short Scale of Creative Self
@@ -15,6 +15,7 @@ This folder contains files related to SSCS – Short Scale of Creative Self. Thi
 * **SSCS\_English.doc**
 * **SSCS\_English.pdf**
 * **SSCS\_English\_Qualtrics.qsf**
+* **SSCS\_German.doc**
 
 ## Administration and Scoring
 
@@ -37,3 +38,7 @@ Karwowski, M., Lebuda, I., & Wiśniewska, E. (2018). Measuring creative self-eff
 ### SSCS\_English\_Qualtrics.qsf
 
 Karwowski, M., Lebuda, I., & Wiśniewska, E. (2018). Measuring creative self-efficacy and creative personal identity. The International Journal of Creativity & Problem Solving, 28(1), 45-57.
+
+### SSCS\_German.doc
+
+Used e.g. in Benedek, M., Saretzki, J. & Lebuda, I. (2025). Why do you think you are creative? An analysis of sources and correlates of creative self-concept judgements. Thinking Skills and Creativity, 57, 101813. https://doi.org/10.1016/j.tsc.2025.101813
